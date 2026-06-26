@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+I’m currently working on exploration about AI Native Games
+
 <!--
 **josemiguelzea/josemiguelzea** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
